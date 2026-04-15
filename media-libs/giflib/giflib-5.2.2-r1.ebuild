@@ -18,6 +18,7 @@ BDEPEND="doc? ( virtual/imagemagick-tools )"
 
 PATCHES=(
 	"${FILESDIR}"/${PN}-5.2.1-fix-missing-quantize-API-symbols.patch
+	"${FILESDIR}"/${PN}-5.2.2-CVE-2026-26740.patch
 	"${FILESDIR}"/${PN}-5.2.2-fortify.patch
 	"${FILESDIR}"/${PN}-5.2.2-verbose-tests.patch
 )
